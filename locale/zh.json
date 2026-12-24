@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "跨会话通信总线",
+    "description": "为独立顶层会话提供点对点信箱、频道广播与本地持久化消息存储。",
+    "detail": "docs/DETAIL.md"
+  }
+}
