@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session bus",
+    "description": "Cross-session mailbox and channel messaging with local persistence.",
+    "detail": "docs/DETAIL.md"
+  }
+}
