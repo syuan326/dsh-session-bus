@@ -1,4 +1,4 @@
 - insert:
     - id: dsh-session-bus
-      name: '@local/dsh-session-bus'
+      name: '@syuan326/dsh-session-bus'
       config: {}

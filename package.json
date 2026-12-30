@@ -1,11 +1,11 @@
 {
-  "name": "@local/dsh-session-bus",
+  "name": "@syuan326/dsh-session-bus",
   "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Cross-session mailbox and channel messaging bus for DeepSeek Harness.",
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.3.0-rc.4 || ^0.4.0-rc.1"
   },
   "exports": {
     ".": "./index.js",
